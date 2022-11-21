@@ -42,4 +42,5 @@ Ex. 2
 ### syntax
 ![image](https://github.com/[user page/image location/etc.imagefile] 
 
+1. Start with an image to upload through Code (see tab at top of page)
 
