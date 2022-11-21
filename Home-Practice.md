@@ -14,14 +14,7 @@ You are looking at it. This page is not intended to provide instruction on creat
 ## Titles and topics
 Three headings to choose from, h1, h2, h3. Icons will appear at top of editing field when in Write mode of wiki page. See examples of how each will appear (from h1-h3) below. 
 # h1
-When writing text between headings, 
-
-you must add a space (press return twice) to create
-
-lines between the text
-
-otherwise all text will 
-appear on the some line
+If you want text to appear on a second line when adding text between heading,you must add a space (press return twice), otherwise all text will appear on the same line. 
 
 ## h2
 intentional left blank 
@@ -88,12 +81,14 @@ Create links to the headings (denoted by #) by separating spaces in the title wi
 Table of contents = #Table-of-Contents
 
 ### Instructor example:
+![Example of how to create TOC from Jordan Stanchev's course on Technical Writing for Software Documentation](https://github.com/h-pennington/Student-Projects/blob/main/Capture_Create%20TOC%20in%20wiki%20example%20from%20Jordan%20Stanchev.JPG)
 
+See this put into practice below. 
 # Table of Content 
 1. [My Topic Title](#My-Topic-Title)
-
 2. [My topic subtitle](#My-topic-subtitle)
 
+Next, my own TOC.
 # Exercise One Table of Content
 1. [Account startup](#Account-startup)
 2. [My first wiki](#My-first-wiki)
