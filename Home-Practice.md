@@ -15,11 +15,20 @@ You are looking at it
 Three headings to choose from, h1, h2, h3
 
 # h1
+When writing text between headings, 
+
+you must add a space (press return twice) to create
+
+lines between the text
+
+otherwise all text will 
+appear on the some line
+
 ## h2
 ### h3
 
 
-## Table
+## Tables
 ### syntax
 " ---|---|--- " <--- this is a table markdown
 
@@ -43,4 +52,55 @@ Ex. 2
 ![image](https://github.com/[user page/image location/etc.imagefile] 
 
 1. Start with an image to upload through Code (see tab at top of page)
+2. Once uploaded, copy url of the uploaded image 
+3. Use image icon to insert picture
+4. Insert url copied from upload in Code and add Alt text (image description or for accessibility features - i.e. screen readers)
 
+![Image of blueberries content created by GitHub user h-pennington](https://github.com/h-pennington/Student-Projects/blob/main/bio%20pic_container%20garden_blue%20berries.jpg)
+
+## Create links
+Use the link icon to insert any link
+My first link comes from the Udemy course I am using to learn about Software documentation and from which this exercise to create this GitHub wiki. Highly recommend and will leave plug for the instructors content throughout this page. 
+[https://www.udemy.com/course/start-your-career-as-user-assistance-developer/] 
+
+Want to learn more? Click link below to visit the Udemy course teaching me more about technical writing for software documentation. 
+
+[Technical Writing: How to Write Software Documentation](https://www.udemy.com/course/start-your-career-as-user-assistance-developer/)
+
+
+
+My second link for extra practice is an embedded videos that come from [the instructors YouTube channel](https://www.youtube.com/channel/UCu-tPlPJTJ5AVk4pAfQeJQA) and presents a process that includes the video thumbnail.
+
+<div align="left">
+      <a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk">
+         <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
+      </a>
+</div>
+
+<div align="left">
+      <a href="https://www.youtube.com/watch?v=KS1Wykyq7W4">
+         <img src="https://img.youtube.com/vi/KS1Wykyq7W4/0.jpg" style="width:100%;">
+      </a>
+</div>
+
+
+
+## Create table of contents
+### syntax
+Create links to the headings (denoted by #) by separating spaces in the title with dashes (-) 
+Table of contents = #Table-of-Contents
+
+### Instructor example (view in Write):
+# Table of Content 
+1. [My Topic Title](#My-Topic-Title)
+
+2. [My topic subtitle](#My-topic-subtitle)
+
+# Exercise One Table of Content
+1. [Account startup](#Account-startup)
+2. [My first wiki](#My-first-wiki)
+3. [Titles and topics](#Titles-and-topics)
+4. [Tables](#Tables)
+5. [Insert an image](#Insert-an-image)
+6. [Create links](#Create-links)
+7. [Create table of contents](#Create-table-of-contents)
