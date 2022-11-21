@@ -10,10 +10,9 @@ Welcome to my first project in Student-Projects wiki page!
 ## Account startup
 First step, create account with user name
 ## My first wiki
-You are looking at it
+You are looking at it. This page is not intended to provide instruction on create a wiki page in markdown, however, it does contain some of my class notes for sections or topics I found less intuitive and needed to write down before praciticing. 
 ## Titles and topics
-Three headings to choose from, h1, h2, h3
-
+Three headings to choose from, h1, h2, h3. Icons will appear at top of editing field when in Write mode of wiki page. See examples of how each will appear (from h1-h3) below. 
 # h1
 When writing text between headings, 
 
@@ -25,9 +24,9 @@ otherwise all text will
 appear on the some line
 
 ## h2
+intentional left blank 
 ### h3
-
-
+intentional left blank 
 ## Tables
 ### syntax
 " ---|---|--- " <--- this is a table markdown
@@ -59,17 +58,17 @@ Ex. 2
 ![Image of blueberries content created by GitHub user h-pennington](https://github.com/h-pennington/Student-Projects/blob/main/bio%20pic_container%20garden_blue%20berries.jpg)
 
 ## Create links
-Use the link icon to insert any link
-My first link comes from the Udemy course I am using to learn about Software documentation and from which this exercise to create this GitHub wiki. Highly recommend and will leave plug for the instructors content throughout this page. 
-[https://www.udemy.com/course/start-your-career-as-user-assistance-developer/] 
+Use the link icon at the top of the edit view in GitHub wiki to insert a link.
+My first link comes from the Udemy course I am using to learn about software documentation and from which this exercise came. I highly recommend this course and will leave plug for the instructors content throughout this page. 
 
-Want to learn more? Click link below to visit the Udemy course teaching me more about technical writing for software documentation. 
+Want to learn more about technical writing for software documentation? Click link below to visit the Udemy course for more information and current pricing. 
 
 [Technical Writing: How to Write Software Documentation](https://www.udemy.com/course/start-your-career-as-user-assistance-developer/)
 
-
-
 My second link for extra practice is an embedded videos that come from [the instructors YouTube channel](https://www.youtube.com/channel/UCu-tPlPJTJ5AVk4pAfQeJQA) and presents a process that includes the video thumbnail.
+
+### syntax
+![Snipping Tool capture of code used to embedded YouTube video with thumbnail ](https://github.com/h-pennington/Student-Projects/blob/main/Capture_code%20capture%20for%20embedding%20YT%20video%20in%20markdown.JPG)
 
 <div align="left">
       <a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk">
@@ -83,14 +82,13 @@ My second link for extra practice is an embedded videos that come from [the inst
       </a>
 </div>
 
-
-
 ## Create table of contents
 ### syntax
 Create links to the headings (denoted by #) by separating spaces in the title with dashes (-) 
 Table of contents = #Table-of-Contents
 
-### Instructor example (view in Write):
+### Instructor example:
+
 # Table of Content 
 1. [My Topic Title](#My-Topic-Title)
 
