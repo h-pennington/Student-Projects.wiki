@@ -37,3 +37,9 @@ Ex. 2
 ---|---|---
 |col1 row1|col2 row1|col3 row1|
 |col1 row2|col2 row2|col3 row2|
+
+## Insert an image
+### syntax
+![image](https://github.com/[user page/image location/etc.imagefile] 
+
+
