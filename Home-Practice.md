@@ -12,6 +12,19 @@ Welcome to my first project in Student-Projects wiki page!
 ## Titles and topics
 ## Table
 ### syntax
+" ---|---|--- " <--- this is a table markdown
 
+" |col1|co2|col3| "   <--- create columns by separating text, or fill, with bars
 
+Examples (view in Write)
 
+Ex. 1
+|col1|co2|col3|
+---|---|---
+|col1 text1|col2 text2|col3 text3|
+
+Ex. 2
+|col1|co2|col3|
+---|---|---
+|col1 text1|col2 text2|col3 text3|
+|col1 text1|col2 text2|col3 text3|
