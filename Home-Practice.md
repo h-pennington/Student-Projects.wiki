@@ -1,17 +1,17 @@
 Welcome to my first project in Student-Projects wiki page!
 # Practical Exercise One
-1. [Create a new repository on GitHub](#Account-startup)
-2. [Create a new page in your GitHub wiki](#My-first-wiki)
-3. [Create a page (topic) table and subtitle](#Titles-and-topics)
-4. [Create a table](#Tables)
-5. [Insert an image](#Insert-an-image)
-6. [Create links](#Create-links)
-7. [Create a table of contents (TOC)](#Create-table-of-contents)
-8. [Additional material](#Additional-material-for-learning-markdown) 
+1. [x] [Create a new repository on GitHub](#Account-startup)
+2. [x] [Create a new page in your GitHub wiki](#My-first-wiki)
+3. [x] [Create a page (topic) table and subtitle](#Titles-and-topics)
+4. [x] [Create a table](#Tables)
+5. [x] [Insert an image](#Insert-an-image)
+6. [x] [Create links](#Create-links)
+7. [x] [Create a table of contents (TOC)](#Create-table-of-contents)
+8. [ ] [Additional learning resources](#Additional-resources-for-learning-markdown) 
 ## Account startup
 First step, create your own account with user name [here.](https://github.com/)
 ## My first wiki
-You are looking at it. 
+You are looking at it :joy: 
 This page is not intended to provide instruction on creating a wiki page in markdown, however, it does contain some of my notes on topics or coding I found less intuitive in GitHub and demonstrates what I learned for this course exercise. This is a page to practice markdown.  
 ## Titles and topics
 Three headings to choose from, h1, h2, h3. Icons will appear at top of editing field when in Write mode of wiki page. See examples of how each will appear (from h1-h3) below. 
@@ -100,5 +100,7 @@ Next, my own TOC.
 6. [Create links](#Create-links)
 7. [Create table of contents](#Create-table-of-contents)
 
-# Additional material for learning markdown
-[Markdown cheat sheet](https://www.markdownguide.org/cheat-sheet)
+# Additional resources for learning markdown
+:pushpin: [Markdown Guide](https://www.markdownguide.org/)
+* [Markdown Guide cheat sheet](https://www.markdownguide.org/cheat-sheet)
+* [GitHub Emoji List](https://gist.github.com/rxaviers/7360908)
