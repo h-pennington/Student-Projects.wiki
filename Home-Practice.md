@@ -6,7 +6,7 @@ Welcome to my first project in Student-Projects wiki page!
 4. [x] [Create a table](#Tables)
 5. [x] [Insert an image](#Insert-an-image)
 6. [x] [Create links](#Create-links)
-7. [x] [Create a table of contents (TOC)](#Create-table-of-contents)
+7. [x] [Create a table of content (TOC)](#Create-table-of-content)
 8. [ ] [Additional learning resources](#Additional-resources-for-learning-markdown) 
 ## Account startup
 First step, create your own account with user name [here.](https://github.com/)
@@ -77,7 +77,7 @@ My second link for extra practice is an embedded videos that come from [the inst
       </a>
 </div>
 
-## Create table of contents
+## Create table of content
 ### syntax
 Create links to the headings (denoted by #) by separating spaces in the title with dashes (-) 
 Table of contents = #Table-of-Contents
@@ -86,12 +86,12 @@ Table of contents = #Table-of-Contents
 ![Example of how to create TOC from Jordan Stanchev's course on Technical Writing for Software Documentation](https://github.com/h-pennington/Student-Projects/blob/main/Capture_Create%20TOC%20in%20wiki%20example%20from%20Jordan%20Stanchev.JPG)
 
 See this put into practice below. 
-# Table of Content 
+## Table of Content 
 1. [My Topic Title](#My-Topic-Title)
 2. [My topic subtitle](#My-topic-subtitle)
 
 Next, my own TOC.
-# Exercise One Table of Content
+## Exercise One Table of Content
 1. [Account startup](#Account-startup)
 2. [My first wiki](#My-first-wiki)
 3. [Titles and topics](#Titles-and-topics)
