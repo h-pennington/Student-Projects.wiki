@@ -11,7 +11,7 @@ Welcome to my first project in Student-Projects wiki page!
 ## Account startup
 First step, create your own account with user name [here.](https://github.com/)
 ## My first wiki
-You are looking at it :joy: 
+You are looking at it :smirk: 
 This page is not intended to provide instruction on creating a wiki page in markdown, however, it does contain some of my notes on topics or coding I found less intuitive in GitHub and demonstrates what I learned for this course exercise. This is a page to practice markdown.  
 ## Titles and topics
 Three headings to choose from, h1, h2, h3. Icons will appear at top of editing field when in Write mode of wiki page. See examples of how each will appear (from h1-h3) below. 
