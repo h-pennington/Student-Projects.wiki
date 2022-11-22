@@ -1,16 +1,18 @@
 Welcome to my first project in Student-Projects wiki page!
 # Practical Exercise One
-1. Create a new repository on GitHub
-2. Create a new page in your GitHub wiki
-3. Create a page (topic) table and subtitle
-4. Create a table
-5. Insert an image
-6. Create links
-7. Create a table of contents (TOC)
+1. [Create a new repository on GitHub](#Account-startup)
+2. [Create a new page in your GitHub wiki](#My-first-wiki)
+3. [Create a page (topic) table and subtitle](#Titles-and-topics)
+4. [Create a table](#Tables)
+5. [Insert an image](#Insert-an-image)
+6. [Create links](#Create-links)
+7. [Create a table of contents (TOC)](#Create-table-of-contents)
+8. [Additional material](#Additional-material-for-learning-markdown) 
 ## Account startup
-First step, create account with user name
+First step, create your own account with user name [here.](https://github.com/)
 ## My first wiki
-You are looking at it. This page is not intended to provide instruction on create a wiki page in markdown, however, it does contain some of my class notes for sections or topics I found less intuitive and needed to write down before praciticing. 
+You are looking at it. 
+This page is not intended to provide instruction on creating a wiki page in markdown, however, it does contain some of my notes on topics or coding I found less intuitive in GitHub and demonstrates what I learned for this course exercise. This is a page to practice markdown.  
 ## Titles and topics
 Three headings to choose from, h1, h2, h3. Icons will appear at top of editing field when in Write mode of wiki page. See examples of how each will appear (from h1-h3) below. 
 # h1
@@ -97,3 +99,6 @@ Next, my own TOC.
 5. [Insert an image](#Insert-an-image)
 6. [Create links](#Create-links)
 7. [Create table of contents](#Create-table-of-contents)
+
+# Additional material for learning markdown
+[Markdown cheat sheet](https://www.markdownguide.org/cheat-sheet)
