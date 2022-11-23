@@ -12,17 +12,17 @@ Before you can begin, you must have the Udemy Android application installed on y
 ## Follow these steps to download a course section for offline viewing. 
 1. Open the Udemy application on your device and select the course curriculum you want to download
 
-![Mobile view of Udemy lecture identified for download](https://github.com/h-pennington/Student-Projects/blob/main/Task_Udemy%20initial%20view%20for%20download%20steps.png)
+![Mobile view of Udemy lecture identified for download](https://github.com/h-pennington/Student-Projects/blob/main/Screenshot_Task_Udemy%20initial%20view%20for%20download%20steps%20.png)
 
 2. Tap the grey download icon found at the top right-hand side of the course section
 
-![Mobile view of Udemy course lectures with highlight over the download icon](https://github.com/h-pennington/Student-Projects/blob/main/Task_Udemy%20download%20started.png)
+![Mobile view of Udemy course lectures with highlight over the download icon](https://github.com/h-pennington/Student-Projects/blob/main/Screenshot_Task_Udemy%20download%20started.png)
 
 3. Next, tap the Download Course options
 
 Once the lectures have been downloaded successfully, the grey icon will change color. You are now ready to view these lectures offline.
 
-![Mobile view of the Udemy course lectures after download has completed](https://github.com/h-pennington/Student-Projects/blob/main/Result_Udemy%20download%20complete.png)
+![Mobile view of the Udemy course lectures after download has completed](https://github.com/h-pennington/Student-Projects/blob/main/Screenshot_Result_Udemy%20download%20complete.png)
 
 ## Reference 
 Summary: 
