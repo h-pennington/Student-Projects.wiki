@@ -1,5 +1,34 @@
 Preamble: This wiki page was constructed to demonstrate student learning of technical writing for software documentation. The page was structured using a template provided by the instructor of the course. 
 
+# How to Download Udemy Course Lectures Using an Android Device.
+This page provides a guide for downloading lectures from Udemy to your Android device to watch while disconnected from the internet.
+
+The following steps will walk you through how to download lectures from a course under My learning library in your Udemy application. Use these steps if you would like to download an entire section of a course. 
+
+## How to download course lectures
+
+Before you can begin, you must have the Udemy Android application installed on your device. If you need to download the application, please navigate to this article (https://www.udemy.com/mobile/). 
+
+## Follow these steps to download a course section for offline viewing. 
+1. Open the Udemy application on your device and select the course curriculum you want to download
+
+![Mobile view of Udemy lecture identified for download](https://github.com/h-pennington/Student-Projects/blob/main/Task_Udemy%20initial%20view%20for%20download%20steps.png)
+
+2. Tap the grey download icon found at the top right-hand side of the course section
+
+![Mobile view of Udemy course lectures with highlight over the download icon](https://github.com/h-pennington/Student-Projects/blob/main/Task_Udemy%20download%20started.png)
+
+3. Next, tap the Download Course options
+
+Once the lectures have been downloaded successfully, the grey icon will change color. You are now ready to view these lectures offline.
+
+![Mobile view of the Udemy course lectures after download has completed](https://github.com/h-pennington/Student-Projects/blob/main/Result_Udemy%20download%20complete.png)
+
+## Reference 
+Summary: 
+
+
+# Instructor Template
 # Concept
 
 ## Summary
