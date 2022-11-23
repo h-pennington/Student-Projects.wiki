@@ -1,4 +1,4 @@
-Preamble: This wiki page was constructed to demonstrate student learning of technical writing for software documentation. The page was structured using a template provided by the instructor of the course. 
+Preamble: This wiki page was constructed to demonstrate student learning of technical writing for software documentation. The page was structured using a template provided by the instructor of the course. THIS EXERCISE IS IN PROGRESS  
 
 # How to Download Udemy Course Lectures Using an Android Device.
 This page provides a guide for downloading lectures from Udemy to your Android device to watch while disconnected from the internet.
