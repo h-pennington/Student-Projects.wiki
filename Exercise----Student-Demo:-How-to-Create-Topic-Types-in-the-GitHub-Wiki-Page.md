@@ -32,6 +32,8 @@ Once the lectures have been downloaded successfully, the grey icon will change c
 For additional guides and resources on this topic, please see the official Udemy support page.
 * [Udemy Support](https://support.udemy.com/hc/en-us/articles/229604708-Downloading-Course-Resources)
 
+
+_end of student exercise_
 ***
 
 
