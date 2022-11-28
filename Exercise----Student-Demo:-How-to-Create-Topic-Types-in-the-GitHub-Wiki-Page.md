@@ -5,6 +5,8 @@ This page provides a guide for downloading lectures from Udemy to your Android d
 
 The following steps will walk you through how to download lectures from a course under My learning library in your Udemy application. Use these steps if you would like to download an entire section of a course. 
 
+
+
 ## How to download course lectures
 
 Before you can begin, you must have the Udemy Android application installed on your device. If you need to download the application, please navigate to this article (https://www.udemy.com/mobile/). 
@@ -18,7 +20,7 @@ Before you can begin, you must have the Udemy Android application installed on y
 
 ![Mobile view of Udemy course lectures with highlight over the download icon](https://github.com/h-pennington/Student-Projects/blob/main/Screenshot_Task_Udemy%20download%20started.png)
 
-3. Next, tap the Download Course options
+3. Next, tap the Download Course option
 
 Once the lectures have been downloaded successfully, the grey icon will change color. You are now ready to view these lectures offline.
 
